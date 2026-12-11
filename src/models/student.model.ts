@@ -14,7 +14,7 @@ const studentSchema = new Schema(
     contact: { mobile: str, email: str, linkedin: str, homeState: str },
     education: {
       tenth: { percentage: num, passingYear: num },
-      twelfth: { percentage: num, passingYear: num },
+      twelth: { percentage: num, passingYear: num },
       diploma: { percentage: num, passingYear: num, collegeName: str, backlogs: num },
       pdcInPpe: str,
       engineering: { stream: str, collegeName: str, percentage: num, passingYear: num, backlogs: num },

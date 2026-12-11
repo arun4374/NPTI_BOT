@@ -61,7 +61,7 @@ Edit `data/students.xlsx`, run `npm run convert` and `npm run seed`. No redeploy
 
 ## Commands
 
-Everyone: text search, `/search`, `/id`, `/help`
+Everyone: text search, `/start`, `/search`, `/clear`, `/id`, `/help`
 
 Admin: `/stream`, `/college`, `/backlogs`, `/percent`, `/birthdays`, `/stats`, `/export [stream]`, `/logs`
 
@@ -69,3 +69,16 @@ Admin: `/stream`, `/college`, `/backlogs`, `/percent`, `/birthdays`, `/stats`, `
 
 - Never commit `.env*` or anything in `data/`. They are in `.gitignore`.
 - `/backlogs 0` matches students whose backlog value is exactly 0 (an `NA` in Excel becomes empty).
+
+## Command menu
+
+After deploying, open this once in your browser to fill the "/" menu in Telegram:
+
+```
+https://your-app.vercel.app/api/telegram?setup=YOUR_WEBHOOK_SECRET
+```
+
+## /clear
+
+Deletes the last ~1000 messages (yours and the bot's) in the private chat.
+Telegram only lets bots delete messages that are less than 48 hours old.
